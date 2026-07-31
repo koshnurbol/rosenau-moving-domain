@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived release."
+type: software
+title: "Rosenau equation in a moving domain: quintic B-spline Galerkin experiments"
+version: 1.0.0
+authors:
+  - family-names: Koshkarbayev
+    given-names: Nurbol
+    orcid: "https://orcid.org/0000-0003-2563-0693"
+    affiliation: "Institute of Mathematics and Mathematical Modeling; SDU University"
+abstract: >-
+  Reproducible Python implementation of a quintic B-spline Galerkin method with
+  linearized Crank--Nicolson time stepping for the Rosenau equation in a
+  one-dimensional noncylindrical domain. The software reproduces the convergence
+  and energy experiments and the figures accompanying the related manuscript.
+keywords:
+  - Rosenau equation
+  - noncylindrical domain
+  - moving boundary
+  - quintic B-splines
+  - Galerkin method
+  - Crank--Nicolson method
+repository-code: "https://github.com/koshnurbol/rosenau-moving-domain"
